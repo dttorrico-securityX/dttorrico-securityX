@@ -10,7 +10,7 @@
 Detección: Wazuh Rule 60122 + Custom 100200 (8 fails / 2 min)
 Triage L1: True Positive, bloqueo IP, hardening RDP
 
-👉 Ver mi lab: [cartera de analista de SOC](https://github.com/dttorrico-securityX/soc-analyst-portfolio)
+👉 Ver mi lab: [Soc-Analyst-PortFolio](https://github.com/dttorrico-securityX/soc-analyst-portfolio)
 
 🧰 **Stack:** Wazuh | FortiGate | Kali | Hydra | Windows Event 4625 | MITRE ATT&CK
 
